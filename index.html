@@ -249,7 +249,46 @@ details.f{background:var(--card);border:1px solid var(--line);border-radius:14px
 }
 </script>
 <link rel="stylesheet" href="assistance550.css?v=wa3"><link rel="stylesheet" href="nuit550.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Vidéos de Dépann’550","itemListElement":[{"@type":"ListItem","position":1,"url":"https://www.depanne550.fr/video-transport-moto.html","name":"Transport d’une moto sur plateau"},{"@type":"ListItem","position":2,"url":"https://www.depanne550.fr/video-chargement-berline.html","name":"Chargement d’une berline sur une rampe"},{"@type":"ListItem","position":3,"url":"https://www.depanne550.fr/video-remorquage-voiture.html","name":"Remorquage auto : la roue sur le plateau"},{"@type":"ListItem","position":4,"url":"https://www.depanne550.fr/video-assistance-route.html","name":"Sur la route avec Dépann’550"}]}</script><style>header .signature550{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;line-height:1;text-decoration:none;color:white}header .signature550 img{height:64px;width:auto;display:block;border-radius:6px;flex:none}.signature550 b{font:italic 900 21px Arial;letter-spacing:-1px}.signature550 em{color:#ff902f}header:has(.signature550){padding-block:5px}.top:has(.signature550){height:68px}.seal550{display:block;width:136px;height:auto;margin:22px auto 0;border-radius:15px}@media(max-width:850px){header .signature550 img{height:52px}.top:has(.signature550){height:54px}.signature550 b{font-size:16px}.signature550{gap:4px!important}}@media(max-width:460px){header .signature550 b{display:none}header .signature550 img{height:55px}body>header:not(:has(.top)){padding:5px 9px;justify-content:space-between}}</style></head>
-<body><header><div class="wrap top"><a class="signature550" href="/" aria-label="Dépann 550"><img src="logo-depann550.jpeg" alt="Dépann 550 – 24h/24, 7j/7"><b aria-hidden="true">DÉPANN<em>550</em></b></a><nav><a href="#services">Services</a><a href="#zones">Zones couvertes</a><a href="#avis">Avis Google</a><a href="#devis">Devis</a><a href="#videos">Vidéos</a><a href="#faq">FAQ</a></nav><a class="btn s" href="tel:+33766205315"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H3c-1 10 8 19 18 18v-5l-5-2-2 2a16 16 0 0 1-6-6l2-2-2-5Z"/></svg> 07 66 20 53 15</a></div></header>
+<body><style>
+#opening550{position:fixed;inset:0;z-index:100000;display:grid;place-content:center;justify-items:center;gap:clamp(10px,3vh,28px);background:radial-gradient(ellipse at center,#0d3260 0%,#071229 52%,#030c1d 100%);color:white;animation:open550-out .32s ease 2.25s forwards;direction:ltr}
+#opening550[hidden]{display:none}
+#opening550 svg{width:min(74vw,43vh,335px);height:auto;overflow:visible}
+#orbit550{transform-origin:452px 430px;animation:open550-turn 1.08s cubic-bezier(.42,0,.24,1) 2 alternate;filter:drop-shadow(0 0 12px #ff8b1e66)}
+@keyframes open550-turn{from{transform:rotate(-25deg)}to{transform:rotate(205deg)}}
+@keyframes open550-out{to{opacity:0;visibility:hidden;pointer-events:none}}
+#opening550 a{color:white;display:flex;align-items:center;gap:12px;text-decoration:none;font:700 clamp(18px,4vw,23px) system-ui;letter-spacing:1px;border:1px solid #ff912c88;border-radius:32px;padding:10px 24px;background:#071a35}
+#opening550 a::before{content:"";width:9px;height:9px;background:#ff912c;border-radius:50%;box-shadow:0 0 12px #ff8b22}
+#opening550 button{position:absolute;top:max(14px,env(safe-area-inset-top));right:16px;padding:12px 16px;border:1px solid #ffffff40;border-radius:30px;background:#07182f;color:white;font:600 14px system-ui;cursor:pointer}
+@media(prefers-reduced-motion:reduce),(max-height:360px){#opening550{display:none}}
+</style>
+<div id="opening550" hidden>
+<button type="button" aria-label="Passer l’animation">Passer ›</button>
+<svg viewBox="0 -26 905 1300" role="img" aria-label="Dépann’550, dépannage 24h/24 et 7j/7">
+<defs>
+<linearGradient id="gold550" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#f16a08"/><stop offset=".62" stop-color="#ff9221"/><stop offset="1" stop-color="#ffd27b"/></linearGradient>
+<clipPath id="dial550"><circle cx="452" cy="430" r="345"/></clipPath>
+<clipPath id="truck550"><path d="M0 863H905V1265H0Z"/></clipPath>
+<path id="curve550" d="M44 430C44 207 224 22 452 22C580 22 695 81 770 175L806 144L827 282L690 249L726 216C660 130 566 81 452 81C234 81 67 229 44 430Z"/>
+</defs>
+<image href="logo-depann550.jpeg" width="905" height="1280" clip-path="url(#dial550)"/>
+<g id="orbit550" fill="url(#gold550)"><use href="#curve550"/><use href="#curve550" transform="rotate(180 452 430)"/></g>
+<image href="logo-depann550.jpeg" width="905" height="1280" y="46" clip-path="url(#truck550)"/>
+</svg>
+<a href="tel:+33766205315">07 66 20 53 15</a>
+</div>
+<script>
+(()=>{
+ const splash=document.getElementById('opening550');
+ const finish=()=>{splash.remove();document.removeEventListener('keydown',escapeIntro)};
+ function escapeIntro(e){if(e.key==='Escape')finish()}
+ if(location.hash||matchMedia('(prefers-reduced-motion: reduce),(max-height:360px)').matches){finish();return}
+ splash.hidden=false;
+ splash.querySelector('button').onclick=finish;
+ document.addEventListener('keydown',escapeIntro);
+ splash.addEventListener('animationend',e=>{if(e.animationName==='open550-out')finish()});
+ setTimeout(finish,2800);
+})();
+</script><header><div class="wrap top"><a class="signature550" href="/" aria-label="Dépann 550"><img src="logo-depann550.jpeg" alt="Dépann 550 – 24h/24, 7j/7"><b aria-hidden="true">DÉPANN<em>550</em></b></a><nav><a href="#services">Services</a><a href="#zones">Zones couvertes</a><a href="#avis">Avis Google</a><a href="#devis">Devis</a><a href="#videos">Vidéos</a><a href="#faq">FAQ</a></nav><a class="btn s" href="tel:+33766205315"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H3c-1 10 8 19 18 18v-5l-5-2-2 2a16 16 0 0 1-6-6l2-2-2-5Z"/></svg> 07 66 20 53 15</a></div></header>
 <main><div class="intro"><div class="wrap split"><div class="pitch"><div class="tag">Chevilly-Larue · 24h/24 · 7j/7</div><h1>Dépannage auto<br>et <em>remorquage</em></h1><p>Batterie à plat, crevaison ou véhicule immobilisé ? Nous intervenons en Île-de-France et transportons votre véhicule partout en Europe.</p><div class="actions"><a class="btn" href="tel:+33766205315"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H3c-1 10 8 19 18 18v-5l-5-2-2 2a16 16 0 0 1-6-6l2-2-2-5Z"/></svg>07 66 20 53 15</a><a class="btn o" href="#devis">Devis gratuit →</a></div><a class="rating" href="#avis"><span>★★★★★</span><b>5,0/5</b> · 49 avis Google ↓</a></div>
 <figure><img src="plateau550.jpeg" width="1127" height="1600" alt="Dépann&#8217;550 — illustration du transport sur plateau" fetchpriority="high"></figure></div></div><section id="services">
 <h2>Nos <span class="h2y">services</span> de dépannage</h2>
