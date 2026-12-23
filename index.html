@@ -46,14 +46,14 @@ footer{text-align:center;color:var(--mut);font-size:.82rem;padding:28px 16px 120
 .chat-input{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#141418} .chat-input input{flex:1;background:#09090b;border:1px solid var(--line);border-radius:99px;padding:11px 14px;color:#fff;outline:none} .chat-input button{background:var(--y);border:0;width:42px;height:42px;border-radius:50%;cursor:pointer;font-weight:900}
 details.f{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}details.f summary{cursor:pointer;padding:16px 18px;font-weight:700;list-style:none}details.f summary::-webkit-details-marker{display:none}details.f summary::after{content:'+';float:right;color:var(--y);font-weight:900}details.f[open] summary::after{content:'–'}details.f p{padding:0 18px 16px;color:var(--mut)}.zones{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-top:22px}.zones div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--y);border-radius:12px;padding:12px 14px;text-align:left}.zones b{display:block}.zones span{color:var(--mut);font-size:.9rem}
 </style>
-<link rel="canonical" href="https://depanne550.fr/">
+<link rel="canonical" href="https://www.depanne550.fr/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Dépann’550">
 <meta property="og:title" content="Dépann’550 – Dépannage &amp; Remorquage 24h/24 en Île-de-France">
 <meta property="og:description" content="Remorquage tous véhicules, batterie, pneus, carburant, ouverture. Devis gratuit. 07 66 20 53 15">
-<meta property="og:url" content="https://depanne550.fr/">
-<meta property="og:image" content="https://depanne550.fr/IMG_4404.png">
+<meta property="og:url" content="https://www.depanne550.fr/">
+<meta property="og:image" content="https://www.depanne550.fr/IMG_4404.png">
 <meta name="geo.region" content="FR-IDF">
 <script type="application/ld+json">
 {
@@ -62,12 +62,12 @@ details.f{background:var(--card);border:1px solid var(--line);border-radius:14px
   "AutoRepair",
   "LocalBusiness"
  ],
- "@id": "https://depanne550.fr/#entreprise",
+ "@id": "https://www.depanne550.fr/#entreprise",
  "name": "Dépann’550",
  "legalName": "DÉPANN’550",
- "url": "https://depanne550.fr/",
- "logo": "https://depanne550.fr/IMG_4404.png",
- "image": "https://depanne550.fr/IMG_4404.png",
+ "url": "https://www.depanne550.fr/",
+ "logo": "https://www.depanne550.fr/IMG_4404.png",
+ "image": "https://www.depanne550.fr/IMG_4404.png",
  "telephone": "+33766205315",
  "email": "550depann@gmail.com",
  "description": "Dépannage et remorquage de véhicules 24h/24, 7j/7 en Île-de-France et dans toute l’Europe : remorquage tous véhicules, démarrage batterie, changement de pneus, livraison de carburant, ouverture de véhicule, véhicules accidentés.",
@@ -250,11 +250,11 @@ details.f{background:var(--card);border:1px solid var(--line);border-radius:14px
 </script>
 </head>
 <body>
-<h1 style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">Dépannage & Remorquage 24h/24 en Île-de-France et Europe – DÉPANN'550 – 07 66 20 53 15</h1>
-<header><div class="logo">DÉPANN'<span>550</span></div><div style="display:flex;gap:8px"><a class="btn s" href="tel:+33766205315">📞 APPELER</a></div></header>
+
+<header><div class="logo">DÉPANN'<span>550</span></div><div style="display:flex;gap:8px"><a class="btn s" href="tel:+33766205315">📞 APPELER</a></div></header><h1 style="text-align:center;font-size:clamp(1.2rem,3vw,2rem);padding:18px">Dépannage auto et remorquage 24h/24 en Île-de-France</h1>
 
 <div class="hero">
-<div class="hero-flyer"><img src="./images/photo-1.jpg" alt="Dépann550 Flyer"></div>
+<div class="hero-flyer"><img src="./images/photo-1.jpg" fetchpriority="high" alt="Dépann 550 : assistance 7j/7 et remorquage en Europe, 07 66 20 53 15"></div>
 <div class="hero-cta">
 <a class="btn" href="tel:+33766205315">📞 07 66 20 53 15</a>
 <a class="btn wa" href="https://wa.me/33766205315?text=Bonjour%20D%C3%A9pann550%2C%20j%27ai%20besoin%20d%27un%20d%C3%A9pannage%20!" target="_blank">💬 WhatsApp Direct</a>
@@ -478,7 +478,7 @@ function addMsg(t,w){const d=document.createElement('div');d.className='msg '+w;
 function botReply(userText){
  const t=userText.toLowerCase();
  let r="";
- if(t.includes("autoroute")||t.includes("a1")||t.includes("a6")||t.includes("panne")) r="🚨 Autoroute : on priorise ! Donne ton KM / sortie + sens. ETA <30min en IDF.";
+ if(t.includes("autoroute")||t.includes("a1")||t.includes("a6")||t.includes("panne")) r="Sur autoroute, contactez le service de secours autoroutier. Hors autoroute, précisez la commune et le type de panne.";
  else if(t.includes("batterie")) r="🔋 Batterie HS : booster sur place. Si morte, on remorque. Tu es où ?";
  else if(t.includes("pneu")||t.includes("crev")) r="🛞 Crevaison : on a le matos. Roue de secours ou remorquage atelier. Position ?";
  else if(t.includes("carburant")||t.includes("essence")||t.includes("sèche")) r="⛽ Panne sèche : on livre 10L pour redémarrer. Adresse exacte ?";
