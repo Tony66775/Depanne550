@@ -33,5 +33,19 @@ $('#forward').href=wa('Bonjour Dépann’550, voici ma demande :\n'+history.join
 $('#chat-send').onclick=()=>answer(input.value);input.onkeydown=e=>{if(e.key==='Enter')answer(input.value)};
 $('#chat-quick').onclick=e=>{if(e.target.dataset.q)answer(e.target.dataset.q)};
 $('#clear').onclick=()=>{history=[];log.replaceChildren();$('#forward').hidden=true;input.value='';msg('Quelle est votre panne ?','bot')};
-if(location.hash==='#assistance')show(true)
+if(!$('.wa-float'))toggle.insertAdjacentHTML('beforebegin',"\u003ca class=\"wa-float\" href=\"https://wa.me/33766205315?text=Bonjour%20D%C3%A9pann550%2C%20j%27ai%20besoin%20d%27un%20d%C3%A9pannage%20!\" target=\"_blank\" aria-label=\"WhatsApp\"\u003e\n\u003csvg viewBox=\"0 0 24 24\"\u003e\u003cpath d=\"M19.05 4.91A9.82 9.82 0 0 0 12.03 2C6.49 2 2.02 6.5 2.02 12.05c0 1.77.46 3.5 1.34 5.02L2 22l5.08-1.33a9.87 9.87 0 0 0 4.71 1.2h.02c5.54 0 10.02-4.5 10.02-10.05a9.77 9.77 0 0 0-2.88-6.91zm-7.02 15.2h-.02a8.06 8.06 0 0 1-4.11-1.13l-.29-.18-3.02.79.81-2.94-.19-.3A8.19 8.19 0 0 1 3.96 12c0-4.54 3.69-8.23 8.23-8.23a8.16 8.16 0 0 1 5.82 2.42 8.17 8.17 0 0 1 2.4 5.82c0 4.54-3.69 8.22-8.23 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.22-.08-.39-.12-.55.13-.16.25-.63.81-.77.97-.14.17-.28.19-.52.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.45-1.37-1.69-.14-.25-.02-.38.11-.5.11-.11.25-.28.37-.42.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.75-1.82-.2-.47-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.17 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.57.18 1.1.16 1.51.1.46-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.07-.1-.23-.16-.48-.28z\"/\u003e\u003c/svg\u003e\n\u003c/a\u003e");
+$('.wa-float').rel='noopener noreferrer';
+const dismissKey='depann550-chat-dismissed';
+let timer;
+function dismiss(){clearTimeout(timer);try{sessionStorage.setItem(dismissKey,'1')}catch{}}
+if(location.hash==='#assistance')show(true);
+else {
+ let closed=false;
+ try{closed=sessionStorage.getItem(dismissKey)==='1'}catch{}
+ if(!closed)timer=setTimeout(()=>{
+   if(!panel.classList.contains('open')&&!document.activeElement.closest('form,input,textarea,select')){
+     panel.classList.add('open');toggle.setAttribute('aria-expanded','true');
+   }
+ },6000);
+}
 })();
