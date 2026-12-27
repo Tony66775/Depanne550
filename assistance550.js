@@ -5,7 +5,7 @@ if(form){
 const update=()=>{const f=new FormData(form);const msg=['Bonjour Dépann’550, je souhaite un devis.',...Array.from(f,([k,v])=>v.trim()?k+' : '+v.trim():'').filter(Boolean)].join('\n');$('#preview').textContent=msg;$('#transfer').href=wa(msg)};
 form.oninput=()=>{$('#summary').hidden=true};
 form.onsubmit=e=>{e.preventDefault();update();$('#summary').hidden=false;$('#transfer').focus()};
-document.querySelectorAll('#services .c6 .card').forEach((c,i)=>{const a=document.createElement('a');a.href='#devis';a.textContent='Demander un devis →';a.setAttribute('aria-label','Devis : '+c.querySelector('h3').textContent);a.onclick=()=>{form.elements[0].selectedIndex=i;$('#summary').hidden=true};c.append(a)});
+document.querySelectorAll('#services .c6 .card').forEach((c,i)=>{const a=document.createElement('a');a.href='#devis';a.textContent='Demander un devis →';a.setAttribute('aria-label','Demander un devis : '+c.querySelector('h3').textContent);a.onclick=()=>{form.elements[0].selectedIndex=i;$('#summary').hidden=true};c.append(a)});
 }
 const show=open=>{panel.classList.toggle('open',open);toggle.setAttribute('aria-expanded',String(open));if(open)input.focus();else {dismiss();toggle.focus()}};
 toggle.onclick=()=>show(!panel.classList.contains('open'));$('#chat-close').onclick=()=>show(false);

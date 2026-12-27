@@ -12,19 +12,19 @@ menu.onclick=e=>{const b=e.target.closest('button');if(!b)return;try{localStorag
 document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.open=false});
 all('[data-clip]').forEach(b=>b.onclick=()=>{all('.shorts iframe').forEach(f=>{f.previousElementSibling.hidden=false;f.remove()});let f=document.createElement('iframe');f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.referrerPolicy='strict-origin-when-cross-origin';f.src='https://www.youtube.com/embed/'+b.dataset.clip+'?autoplay=1&playsinline=1&rel=0';b.hidden=true;b.after(f)});
-if(t[0]==='fr')return;
+if(t[0]==='fr')return;all('.guide550,.detail550,.review550,#position550,#geo550').forEach(e=>e.remove());
 document.documentElement.lang=t[0];document.documentElement.dir=t[0]==='ar'?'rtl':'ltr';
 const home=!!$('#quote'),base=home?'':'/',tel='07 66 20 53 15';
 document.title='Dépann’550 | '+t[2]+' · 24/7';
 set('#local550 h2','Chevilly-Larue · Île-de-France');all('.shorts a[href^=video-]').forEach((a,i)=>a.textContent=t[7]+' 0'+(4-i)+' →');set('#videos h2',t[7]+' · Dépann’550');set('#avis h2',t[6]);set('#avis .eyebrow','DÉPANN’550 · GOOGLE MAPS');set('#avis a',t[6]+' ↗');set('#avis p:last-child','Google Maps · 23/12/2026');$('.score').lastChild.textContent=' 49 '+t[6];all('blockquote').forEach(b=>{b.lang='fr';b.dir='ltr'});
 if(home){set('#services>div:last-child',t[19]);
-all('#photos img').forEach((img,i)=>{const label=[t[15],t[13],t[19],t[2],t[2],'24/7'][i];img.alt=label;img.nextElementSibling.lastElementChild.textContent=label;if(i===5)img.nextElementSibling.firstElementChild.textContent='DÉPANN’550'});
+all('#photos img').forEach((img,i)=>{const label=[t[15],t[13],t[19],t[2],t[2],'24/7'][i];img.alt=label;(img.closest("picture")||img).nextElementSibling.lastElementChild.textContent=label;if(i===5)(img.closest("picture")||img).nextElementSibling.firstElementChild.textContent='DÉPANN’550'});
 set('#villes-seo a[href*="autoroute"]',t[27]+' A1');set('#villes-seo a[href*="europe"]',t[19]);
 all('nav a').forEach(a=>a.textContent=({services:t[4],zones:t[25],avis:t[6],videos:t[7],devis:t[5],faq:'FAQ'})[a.hash.slice(1)]);
 set('h1',t[2]);set('.pitch p',t[3]);set('.tag','Chevilly-Larue · 24/7');set('.actions .o',t[5]+' →');$('.rating').lastChild.textContent=' · 49 '+t[6];set('#services h2',t[4]);
 all('#services .c6 .card').forEach((c,i)=>{c.querySelector('h3').textContent=t[13+i];c.querySelector('p').hidden=true;const a=c.querySelector('a');a.textContent=t[5]+' →';a.setAttribute('aria-label',t[5]+' : '+t[13+i])});
 all('main>section:not([id]),.lead,#services h2:not(:first-child),#villes-seo> :not(div),#photos>div:last-child').forEach(n=>n.hidden=true);
-set('#devis .eyebrow','DÉPANN’550 · 24/7');set('#devis h2',t[5]);set('#devis>div>p:first-of-type',t[3]);$('#devis>div>p:nth-of-type(2)').firstChild.textContent=t[12];set('.notice',t[22]);set('#quote button',t[11]+' →');set('#quote small',t[21]);set('#transfer','WhatsApp ↗');
+set('#devis .eyebrow','DÉPANN’550 · 24/7');set('#devis h2',t[5]);set('#devis>div>p:first-of-type',t[3]);$('#devis>div>p:nth-of-type(2)').firstChild.textContent=t[12];set('.notice',t[22]);set('#quote button.btn',t[11]+' →');set('#quote small:not(#geo550)',t[21]);set('#transfer','WhatsApp ↗');
 all('#quote label').forEach((l,i)=>{l.firstChild.textContent=t[[4,8,9,10][i]];let el=l.querySelector('select,input');el.name=l.firstChild.textContent;if(i)el.placeholder=['','Paris','Renault Clio','Lyon'][i]});
 all('option').forEach((o,i)=>o.textContent=t[13+i]);
 $('#quote').onsubmit=e=>{e.preventDefault();let m=t[5]+' · Dépann’550\n'+[...new FormData(e.target)].filter(x=>x[1].trim()).map(x=>x.join(' : ')).join('\n');set('#preview',m);$('#transfer').href='https://wa.me/33766205315?text='+encodeURIComponent(m);$('#summary').hidden=false;$('#transfer').focus()};
@@ -32,7 +32,7 @@ set('#zones h2',t[25]);set('#photos h2',t[26]);set('.bar a:first-child',t[12]);s
 }else if(document.getElementById('watch550')){set('#watch550 .call',t[5]);set('#watch550 article a:first-of-type','YouTube ↗');set('#watch550 article p:last-child',t[3]);set('footer a:first-child',t[7]);}else{
 const area=JSON.parse($('script[type="application/ld+json"]').textContent).areaServed;
 const region=typeof area==='string'?area:'Île-de-France';
-$('main').innerHTML='<p><a href="/">← Dépann’550</a></p><h1></h1><p></p><a class="btn" href="tel:+33766205315" dir="ltr">'+tel+'</a><a class="btn wa" href="/#devis">'+t[5]+'</a><div class="card"><h2>'+t[4]+'</h2>'+t.slice(13,20).join(' · ')+'</div><p>'+t[22]+'</p><a href="/#zones">'+t[25]+' →</a>';set('h1',t[2]+' · '+region);set('main>p:nth-child(3)',t[3]);
+const original550=$('main').cloneNode(true);$('main').innerHTML='<p><a href="/">← Dépann’550</a></p><h1></h1><p></p><a class="btn" href="tel:+33766205315" dir="ltr">'+tel+'</a><a class="btn wa" href="/#devis">'+t[5]+'</a><div class="card"><h2>'+t[4]+'</h2>'+t.slice(13,20).join(' · ')+'</div><p>'+t[22]+'</p><a href="/#zones">'+t[25]+' →</a>';set('h1',t[2]+' · '+region);const details550=document.createElement('details');details550.lang='fr';details550.dir='ltr';details550.innerHTML='<summary>Version détaillée en français</summary>';original550.querySelector('h1')?.remove();details550.append(...original550.childNodes);$('main').append(details550);set('main>p:nth-child(3)',t[3]);
 }
 all('a[href^="tel:"]').forEach(a=>a.dir='ltr');if(!document.getElementById('watch550'))set('footer','© Dépann’550 · BOUROUBA Redha · SIRET 131 728 651 00012 · 550depann@gmail.com');
 const log=$('#chat-msgs'),inp=$('#chat-in'),forward=$('#forward');let lines=[];
