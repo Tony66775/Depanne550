@@ -16,6 +16,7 @@ function answer(t){
 t=t.trim();if(!t)return;input.value='';msg(t,'user');
 const v=t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 if(/autoroute|\ba\s*\d{1,3}\b|blesse|danger|incendie|112/.test(v)){
+$('#forward').hidden=true;
 msg('En cas de danger ou de blessure, appelez le 112. Sur autoroute, contactez en priorité les secours autoroutiers. Ce chat ne déclenche aucune intervention.','bot');history=[];return}
 history.push(t);history=history.slice(-5);
 const pairs=[
