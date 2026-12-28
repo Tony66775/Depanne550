@@ -15,7 +15,7 @@ function msg(t,who){const d=document.createElement('div');d.className='msg '+who
 function answer(t){
 t=t.trim();if(!t)return;input.value='';msg(t,'user');
 const v=t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-if(/autoroute|\ba\s*\d{1,3}\b|blesse|danger|incendie/.test(v)){
+if(/autoroute|\ba\s*\d{1,3}\b|blesse|danger|incendie|112/.test(v)){
 msg('En cas de danger ou de blessure, appelez le 112. Sur autoroute, contactez en priorité les secours autoroutiers. Ce chat ne déclenche aucune intervention.','bot');history=[];return}
 history.push(t);history=history.slice(-5);
 const pairs=[
@@ -48,4 +48,30 @@ else {
    }
  },6000);
 }
+})();
+
+// One tap-to-call action per assistant response, including translated replies.
+(() => {
+  const log = document.getElementById('chat-msgs');
+  if (!log) return;
+  function invite(message) {
+    if (!message.matches?.('.msg.bot') || message.querySelector('.call550')) return;
+    const emergency = /112/.test(message.textContent) && document.getElementById('forward').hidden;
+    const french = document.documentElement.lang.startsWith('fr');
+    const label = french ? 'Appeler maintenant' : document.querySelector('#chat-box .links a').textContent;
+    const call = document.createElement('a');
+    call.className = 'call550';
+    call.href = emergency ? 'tel:112' : 'tel:+33766205315';
+    call.style.cssText = 'display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;margin-top:8px;padding:5px 8px;border-radius:10px;background:#42e58b;color:#06160d;font:bold 15px/1.3 system-ui;text-decoration:none;text-align:center';
+    const number = document.createElement('bdi');
+    number.dir = 'ltr';
+    number.textContent = emergency ? '112' : french ? '07 66 20 53 15' : '+33 7 66 20 53 15';
+    call.append(emergency && french ? 'Urgence uniquement' : '☎ ' + label, number);
+    message.append(call);
+  }
+  log.querySelectorAll('.msg.bot').forEach(invite);
+  new MutationObserver(records => {
+    for (const record of records) record.addedNodes.forEach(invite);
+    log.scrollTop = log.scrollHeight;
+  }).observe(log, {childList:true});
 })();
