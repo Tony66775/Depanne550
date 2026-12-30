@@ -63,7 +63,7 @@ else {
     const call = document.createElement('a');
     call.className = 'call550';
     call.href = emergency ? 'tel:112' : 'tel:+33766205315';
-    call.style.cssText = 'display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;margin-top:8px;padding:5px 8px;border-radius:10px;background:#42e58b;color:#06160d;font:bold 15px/1.3 system-ui;text-decoration:none;text-align:center';
+    call.style.cssText = 'display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;margin-top:8px;padding:5px 8px;border-radius:10px;background:#ff902e;color:#0e0e10;font:bold 15px/1.3 system-ui;text-decoration:none;text-align:center';
     const number = document.createElement('bdi');
     number.dir = 'ltr';
     number.textContent = emergency ? '112' : french ? '07 66 20 53 15' : '+33 7 66 20 53 15';
