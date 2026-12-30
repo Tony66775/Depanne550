@@ -34,7 +34,7 @@ const area=JSON.parse($('script[type="application/ld+json"]').textContent).areaS
 const region=typeof area==='string'?area:'Île-de-France';
 const original550=$('main').cloneNode(true);$('main').innerHTML='<p><a href="/">← Dépann’550</a></p><h1></h1><p></p><a class="btn" href="tel:+33766205315" dir="ltr">'+tel+'</a><a class="btn wa" href="/#devis">'+t[5]+'</a><div class="card"><h2>'+t[4]+'</h2>'+t.slice(13,20).join(' · ')+'</div><p>'+t[22]+'</p><a href="/#zones">'+t[25]+' →</a>';set('h1',t[2]+' · '+region);const details550=document.createElement('details');details550.lang='fr';details550.dir='ltr';details550.innerHTML='<summary>Version détaillée en français</summary>';original550.querySelector('h1')?.remove();details550.append(...original550.childNodes);$('main').append(details550);set('main>p:nth-child(3)',t[3]);
 }
-all('a[href^="tel:"]').forEach(a=>a.dir='ltr');if(!document.getElementById('watch550'))set('footer','© Dépann’550 · BOUROUBA Redha · SIRET 131 728 651 00012 · 550depann@gmail.com');
+all('a[href^="tel:"]').forEach(a=>a.dir='ltr');
 const log=$('#chat-msgs'),inp=$('#chat-in'),forward=$('#forward');let lines=[];
 set('.chat-head strong','Dépann’550 · 24/7');set('#clear',t[23]);set('.links a:first-child',t[12]);set('#forward','WhatsApp ↗');inp.placeholder=t[24];inp.setAttribute('aria-label',t[24]);$('#chat-close').setAttribute('aria-label','×');$('#chat-send').setAttribute('aria-label',t[11]);$('#chat-bubble').setAttribute('aria-label','Chat · Dépann’550');$('#chat-box').setAttribute('aria-label','Chat');
 const add=(v,c)=>{const d=document.createElement('div');d.className='msg '+c;d.textContent=v;log.append(d);log.scrollTop=log.scrollHeight};
