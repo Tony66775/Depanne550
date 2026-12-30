@@ -15,10 +15,10 @@ all('[data-clip]').forEach(b=>b.onclick=()=>{if(!window.allowVideo550?.())return
 if(t[0]==='fr')return;all('.guide550,.detail550,.review550,#position550,#geo550').forEach(e=>e.remove());
 document.documentElement.lang=t[0];document.documentElement.dir=t[0]==='ar'?'rtl':'ltr';
 const home=!!$('#quote'),base=home?'':'/',tel='07 66 20 53 15';
-document.title='Dépann’550 | '+t[2]+' · 24/7';
+
 set('#local550 h2','Chevilly-Larue · Île-de-France');all('.shorts a[href^=video-]').forEach((a,i)=>a.textContent=t[7]+' 0'+(4-i)+' →');set('#videos h2',t[7]+' · Dépann’550');set('#avis h2',t[6]);set('#avis .eyebrow','DÉPANN’550 · GOOGLE MAPS');set('#avis a',t[6]+' ↗');set('#avis p:last-child','Google Maps · 23/12/2026');$('.score').lastChild.textContent=' 49 '+t[6];all('blockquote').forEach(b=>{b.lang='fr';b.dir='ltr'});
 if(home){set('#services>div:last-child',t[19]);
-all('#photos img').forEach((img,i)=>{const label=[t[15],t[13],t[19],t[2],t[2],'24/7'][i];img.alt=label;(img.closest("picture")||img).nextElementSibling.lastElementChild.textContent=label;if(i===5)(img.closest("picture")||img).nextElementSibling.firstElementChild.textContent='DÉPANN’550'});
+all('#photos img').forEach((img,i)=>{const label=[t[15],t[13],t[19],t[2],t[2],'24/7'][i];(img.closest("picture")||img).nextElementSibling.lastElementChild.textContent=label;if(i===5)(img.closest("picture")||img).nextElementSibling.firstElementChild.textContent='DÉPANN’550'});
 set('#villes-seo a[href*="autoroute"]',t[27]+' A1');set('#villes-seo a[href*="europe"]',t[19]);
 all('nav a').forEach(a=>a.textContent=({services:t[4],zones:t[25],avis:t[6],videos:t[7],devis:t[5],faq:'FAQ'})[a.hash.slice(1)]);
 set('h1',t[2]);set('.pitch p',t[3]);set('.tag','Chevilly-Larue · 24/7');set('.actions .o',t[5]+' →');$('.rating').lastChild.textContent=' · 49 '+t[6];set('#services h2',t[4]);
