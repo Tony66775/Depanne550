@@ -1,0 +1,10 @@
+﻿html body a.btn:not([data-primary]),html body .bar a.btn,html body #watch550 a.call,html body a.call404,html body .links a:first-child,html body #quote button.btn,html body a.call550{background:#1b1b1f!important;color:#fff!important;border:1px solid #87878e!important;box-shadow:none!important;text-shadow:none!important}
+html body a[data-primary],html body .actions a[data-primary],html body #watch550 article a[data-primary],html body .lost550 nav a[data-primary]{display:inline-flex!important;justify-content:center;align-items:center;text-align:center;min-height:48px;box-sizing:border-box;max-width:100%;padding:13px 18px!important;border-radius:10px;background:linear-gradient(160deg,#ffb059,#ff8117)!important;color:#111!important;font:750 16px/1.35 system-ui!important;text-decoration:none!important;text-shadow:none!important;white-space:normal!important;margin-block:8px;box-shadow:0 3px 15px #f7821826}
+html body .actions{flex-wrap:wrap}
+html body .actions a[data-primary]{flex:1 0 220px}
+html body #quote .err550,html body .err550{display:block;color:#ffcfb3!important;background:#351914;padding:6px 9px;font:500 14px/1.4 system-ui;overflow-wrap:anywhere}
+.err550:empty{display:none!important}
+html body #quote .err550:empty,html body .err550:empty{display:none!important}
+[aria-invalid=true]{outline:2px solid #ffa068!important}
+html body #quote [hidden]{display:none!important}
+@media(max-width:550px){html body .actions a[data-primary]{flex-basis:100%}html body .actions a.btn.o{min-height:44px;width:100%}}
