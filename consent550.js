@@ -21,7 +21,7 @@ function apply(value){
  box.hidden=!!choice
  if(choice)timer=setTimeout(()=>apply(choice),Math.min(2000000000,choice.until-Date.now()))
  const enabled=!!choice?.ok
- document.querySelectorAll('[data-thumb]').forEach(img=>{img.src=enabled?img.dataset.thumb:'/depann-metal.webp'})
+ document.querySelectorAll('[data-thumb]').forEach(img=>{img.src=enabled?img.dataset.thumb:'/badge120.webp'})
  if(gate){gate.hidden=enabled; if(enabled&&!document.querySelector('#watch550 iframe'))gate.after(template.content.cloneNode(true))}
  if(!enabled)document.querySelectorAll('.shorts iframe,#watch550 iframe').forEach(frame=>{frame.previousElementSibling.hidden=false;frame.remove()})
 }

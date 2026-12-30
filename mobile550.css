@@ -1,0 +1,38 @@
+﻿body .intro figure img{width:100%!important;height:100%!important;object-fit:cover!important}
+body #opening550{animation:open550-out .15s ease .5s forwards!important}
+#opening550 .emblem550 img{height:auto;max-width:100%}
+body .card,body .zones>div,body .f,body #quote,body .reviews article{background:#19191c!important;color:#f6f6f7}
+body input::placeholder,body textarea::placeholder{color:#bbb!important;opacity:1}
+body .card p,body .zones>div span,body .f p,body footer small{color:#dedee3!important}
+body .card a,body .legal550 a{color:#ffb877!important}
+#toggle550{display:none}
+.lost550{text-align:center;padding:24px 0}.lost550 img{width:120px;height:auto;display:block;margin:auto}.lost550 strong{display:block;color:#ff902e;font:italic 900 60px/1.1 Arial}.lost550 nav{display:flex!important;justify-content:center;flex-wrap:wrap;gap:8px;margin:20px auto}.lost550 a{display:inline-flex;align-items:center;padding:12px;color:#ffb674;min-height:44px}.lost550 .call404{background:#ff932f;color:#111;border-radius:10px;font-weight:bold}
+@media(max-width:900px){
+#toggle550{display:inline-grid;place-items:center;background:#19191b;color:#fff;border:1px solid #67676b;border-radius:9px;font:22px Arial;width:44px;height:44px;flex:none;order:5}
+header .top{position:relative;gap:5px!important;justify-content:space-between}
+#mainNav550{display:none!important}
+#mainNav550.expanded550{position:absolute;display:grid!important;grid-template-columns:1fr 1fr;top:100%;left:0;right:0;background:#111114;border:1px solid #555;padding:10px;gap:4px;z-index:500;max-height:70dvh;overflow:auto}
+#mainNav550 a{display:flex;align-items:center;padding:8px;min-height:44px;color:white;font:600 15px system-ui}
+body .top .btn.s,body .lang550 summary,body .lang550 button,body button,body input:not([type=checkbox]),body select,body textarea,body summary{min-height:44px!important}
+body input,body select,body textarea{font-size:16px!important}
+body .top .btn.s,body .lang550 summary{font-size:13px!important}
+body .legal550 a,body .card a,body .rating,body footer a:not(.signature550),body .more550 a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;flex-wrap:wrap;font-size:14px!important}
+body .rating{gap:4px}
+body p,body li,body blockquote,body label{font-size:max(16px,1rem);line-height:1.55}
+body small,body .eyebrow,body .tag,body .zones span,body footer{font-size:14px!important}
+body .lang550[open]>div{max-height:62dvh;overflow:auto}
+body main,body footer{overflow-wrap:anywhere}
+body #cookies550{bottom:76px;font-size:15px}
+body :is(a,button,summary,input,select):focus-visible{outline:3px solid #ffbd78;outline-offset:2px}
+}
+@media(max-width:360px){body .top .btn.s{font-size:11px!important}body .top .signature550 img{max-width:44px;height:auto}}
+@media(max-width:900px){
+body header>a[href^="tel"],body article>a,body section>a:not(.signature550),body main p>a:only-child,body #contact a:not(.btn),body main div>a[href^="mailto"]{display:inline-flex;align-items:center;min-height:44px;max-width:100%;overflow-wrap:anywhere}
+body .lost550 nav{padding-bottom:50px}
+body #mainNav550 a{color:#fff!important;background:#202023!important;border-radius:6px}
+}
+body #cookies550 button{color:#141414!important;background:#ff912f!important}
+body #chat-box .chat-input input::placeholder{color:#c6c6c6!important}
+body .lost550 .call404{color:#111!important}
+body #opening550 .emblem550 img{animation-duration:.62s!important}
+@media(prefers-reduced-motion:reduce){body #opening550{display:none!important}}
