@@ -11,7 +11,7 @@ menu.innerHTML='<summary aria-label="Langue / Language">'+flag(t)+t[0].toUpperCa
 menu.onclick=e=>{const b=e.target.closest('button');if(!b)return;try{localStorage.setItem('dep550-language',b.dataset.lang)}catch{}menu.open=false;if(b.dataset.lang!==t[0])location.reload()};
 document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.open=false});
-all('[data-clip]').forEach(b=>b.onclick=()=>{all('.shorts iframe').forEach(f=>{f.previousElementSibling.hidden=false;f.remove()});let f=document.createElement('iframe');f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.referrerPolicy='strict-origin-when-cross-origin';f.src='https://www.youtube.com/embed/'+b.dataset.clip+'?autoplay=1&playsinline=1&rel=0';b.hidden=true;b.after(f)});
+all('[data-clip]').forEach(b=>b.onclick=()=>{if(!window.allowVideo550?.())return;all('.shorts iframe').forEach(f=>{f.previousElementSibling.hidden=false;f.remove()});let f=document.createElement('iframe');f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.referrerPolicy='strict-origin-when-cross-origin';f.src='https://www.youtube.com/embed/'+b.dataset.clip+'?autoplay=1&playsinline=1&rel=0';b.hidden=true;b.after(f)});
 if(t[0]==='fr')return;all('.guide550,.detail550,.review550,#position550,#geo550').forEach(e=>e.remove());
 document.documentElement.lang=t[0];document.documentElement.dir=t[0]==='ar'?'rtl':'ltr';
 const home=!!$('#quote'),base=home?'':'/',tel='07 66 20 53 15';
